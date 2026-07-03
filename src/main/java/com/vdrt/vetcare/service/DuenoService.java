@@ -1,10 +1,15 @@
 package com.vdrt.vetcare.service;
 
-import com.vdrt.vetcare.model.Dueno;
+import com.vdrt.vetcare.dto.dueno.DuenoRequest;
+import com.vdrt.vetcare.dto.dueno.DuenoResponse;
 
 import java.util.List;
 
 public interface DuenoService {
 
-    List<Dueno> listarTodos();
+    List<DuenoResponse> listarTodos();
+    DuenoResponse buscarPorId(Long id);
+    DuenoResponse crear(DuenoRequest request);
+    DuenoResponse actualizar(Long id, DuenoRequest request);
+    void eliminar(Long id);
 }
